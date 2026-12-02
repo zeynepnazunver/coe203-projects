@@ -1,0 +1,22 @@
+[
+  {
+    "code": "COE203",
+    "name": "ADVANCED PROGRAMMING WITH PYTHON"
+  },
+  {
+    "code": "MATH213",
+    "name": "NUMERICAL METHODS FOR ENGINEERS"
+  },
+  {
+    "code": "MATH109",
+    "name": "CALCULUS"
+  },
+  {
+    "code": "PHYS101",
+    "name": "PHYSICS"
+  },
+  {
+    "code": "MATH111",
+    "name": "DISCRETE MATHEMATICS"
+  }
+]

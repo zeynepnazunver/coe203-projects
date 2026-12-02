@@ -1,0 +1,38 @@
+[
+  {
+    "course": "COE203",
+    "title": "Project 1",
+    "due": "2026-12-02",
+    "done": false
+  },
+  {
+    "course": "COE203",
+    "title": "Final",
+    "due": "2027-01-30",
+    "done": false
+  },
+  {
+    "course": "MATH213",
+    "title": "Homework 3",
+    "due": "2026-11-30",
+    "done": false
+  },
+  {
+    "course": "MATH109",
+    "title": "Midterm",
+    "due": "2026-11-28",
+    "done": true
+  },
+  {
+    "course": "MATH111",
+    "title": "Quiz 2",
+    "due": "2026-12-04",
+    "done": false
+  },
+  {
+    "course": "PHYS101",
+    "title": "Lab Report",
+    "due": "2026-12-06",
+    "done": false
+  }
+]
